@@ -1,0 +1,37 @@
+# Large artifacts
+*.mp4
+*.MP4
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Python cache/env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.env.*
+
+# Tooling/editor/local machine files
+.codex/
+.gitignore.local
+.idea/
+.vscode/
+.cache/
+.config/
+.lightning_studio/
+.zsh_history
+.zcompdump
+.copilot/
+.cursor-server
+.vscode-server
+.windsurf-server
+.wget-hsts
+
+# OS noise
+.DS_Store
+Thumbs.db
